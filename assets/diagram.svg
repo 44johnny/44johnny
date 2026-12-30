@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
+  <title id="t">How the Norte Compute setup fits together</title>
+  <desc id="d">A customer orders through the storefront and billing system, which triggers automatic server creation on a Proxmox VE host. The host is managed only through a private WireGuard VPN and sends encrypted backups every night to an off-site Proxmox Backup Server.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b3147"/>
+      <stop offset="1" stop-color="#2c4a66"/>
+    </linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#ff9a61"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="500" rx="16" fill="url(#bg)"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#f2f6fa">
+    <text x="40" y="44" font-size="14" font-weight="600" fill="#ff9a61" letter-spacing="2">NORTE COMPUTE  ·  HOW IT FITS TOGETHER</text>
+
+    <!-- boxes -->
+    <g fill="#e6edf4" fill-opacity=".08" stroke="#e6edf4" stroke-opacity=".3" stroke-width="2">
+      <rect x="40" y="75" width="250" height="100" rx="12"/>
+      <rect x="330" y="75" width="250" height="100" rx="12"/>
+      <rect x="620" y="75" width="250" height="100" rx="12"/>
+      <rect x="40" y="225" width="250" height="100" rx="12"/>
+      <rect x="330" y="225" width="250" height="100" rx="12"/>
+      <rect x="910" y="380" width="250" height="90" rx="12"/>
+    </g>
+    <rect x="910" y="60" width="250" height="280" rx="12" fill="#e6edf4" fill-opacity=".05" stroke="#ff9a61" stroke-opacity=".75" stroke-width="2"/>
+    <g fill="#e6edf4" fill-opacity=".12" stroke="#e6edf4" stroke-opacity=".3" stroke-width="1.5">
+      <rect x="930" y="120" width="210" height="44" rx="8"/>
+      <rect x="930" y="174" width="210" height="44" rx="8"/>
+      <rect x="930" y="228" width="210" height="44" rx="8"/>
+    </g>
+    <g fill="#ff9a61">
+      <circle cx="1118" cy="142" r="5"/>
+      <circle cx="1118" cy="196" r="5"/>
+      <circle cx="1118" cy="250" r="5"/>
+    </g>
+
+    <!-- arrows -->
+    <g fill="none" stroke="#e6edf4" stroke-opacity=".7" stroke-width="2.5" marker-end="url(#a)">
+      <path d="M290 125H326"/>
+      <path d="M580 125H616"/>
+      <path d="M870 125H906"/>
+      <path d="M290 275H326"/>
+      <path d="M580 275H906" stroke-dasharray="7 7"/>
+      <path d="M1035 340V376"/>
+    </g>
+
+    <!-- labels -->
+    <g text-anchor="middle">
+      <text x="165" y="121" font-size="24" font-weight="700">Customer</text>
+      <text x="165" y="150" font-size="18" fill="#a9bccf">orders online</text>
+
+      <text x="455" y="121" font-size="24" font-weight="700">Billing and orders</text>
+      <text x="455" y="150" font-size="18" fill="#a9bccf">PNLCS storefront</text>
+
+      <text x="745" y="121" font-size="24" font-weight="700">Server creation</text>
+      <text x="745" y="150" font-size="18" fill="#a9bccf">scripted, dry run first</text>
+
+      <text x="165" y="271" font-size="24" font-weight="700">Administrator</text>
+      <text x="165" y="300" font-size="18" fill="#a9bccf">keys, no passwords</text>
+
+      <text x="455" y="271" font-size="24" font-weight="700">Private VPN</text>
+      <text x="455" y="300" font-size="18" fill="#a9bccf">WireGuard</text>
+
+      <text x="745" y="262" font-size="18" fill="#a9bccf">management only</text>
+
+      <text x="1035" y="98" font-size="24" font-weight="700">Proxmox VE host</text>
+      <text x="1025" y="148" font-size="18" fill="#e6edf4">customer server</text>
+      <text x="1025" y="202" font-size="18" fill="#e6edf4">customer server</text>
+      <text x="1025" y="256" font-size="18" fill="#e6edf4">customer server</text>
+      <text x="1035" y="312" font-size="18" fill="#a9bccf">KVM virtual machines</text>
+
+      <text x="1035" y="418" font-size="24" font-weight="700">Off-site backups</text>
+      <text x="1035" y="447" font-size="18" fill="#a9bccf">Proxmox Backup Server</text>
+    </g>
+    <text x="1018" y="364" font-size="18" fill="#a9bccf" text-anchor="end">nightly, encrypted</text>
+
+    <text x="40" y="420" font-size="20" fill="#e6edf4">Designed and scripted.</text>
+    <text x="40" y="450" font-size="20" fill="#a9bccf">Goes live when the hardware is racked.</text>
+  </g>
+</svg>
