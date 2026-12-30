@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/44johnny/44johnny/main/assets/banner.svg" alt="Johnny. Infrastructure, networking and automation. English and Español." width="100%">
+  <img src="https://raw.githubusercontent.com/44johnny/44johnny/main/assets/banner.svg?v=2" alt="Johnny. Infrastructure, networking and automation. English and Español." width="100%">
 </p>
 
 I design, build and run small, dependable systems: the servers, the networks they sit on, and the scripts that keep both predictable. I work in English and Spanish.
@@ -9,7 +9,7 @@ I design, build and run small, dependable systems: the servers, the networks the
 Co-founding **[Norte Compute](https://github.com/Norte-Compute)** with my dad: a hosting and IT business in Northwest Indiana that runs its own hardware and serves customers in both languages. I am responsible for the technical side.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/44johnny/44johnny/main/assets/diagram.svg" alt="How the Norte Compute setup fits together: a customer orders through the billing system, which triggers scripted server creation on a Proxmox VE host. The host is managed only through a private WireGuard VPN and sends encrypted backups every night to an off-site Proxmox Backup Server." width="100%">
+  <img src="https://raw.githubusercontent.com/44johnny/44johnny/main/assets/diagram.svg?v=2" alt="How the Norte Compute setup fits together: a customer orders through the billing system, which triggers scripted server creation on a Proxmox VE host. The host is managed only through a private WireGuard VPN and sends encrypted backups every night to an off-site Proxmox Backup Server." width="100%">
 </p>
 
 What that picture means in practice:
